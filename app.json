@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "GuardianAI",
+    "slug": "guardianai",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.guardianai.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "RECEIVE_BOOT_COMPLETED",
+        "FOREGROUND_SERVICE"
+      ],
+      "googleServicesFile": "./google-services.json",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B2027"
+      }
+    },
+    "splash": {
+      "backgroundColor": "#0B2027",
+      "resizeMode": "contain"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "GuardianAI uses your location only to notify emergency contacts during an emergency alert."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#3b3fd9"
+        }
+      ],
+      [
+        "expo-task-manager"
+      ],
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "f95a616d-1a1a-443e-b425-75c441979897"
+      }
+    },
+    "owner": "sanjana0613"
+  }
+}
